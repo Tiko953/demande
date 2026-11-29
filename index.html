@@ -128,13 +128,16 @@ p{font-size:17px;line-height:1.45;margin:10px 0}
     <div class="card">
       <div class="kicker">Pièce n°1 · Fiche du suspect</div>
       <h2>D'abord, les présentations.</h2>
-      <figure class="pola" style="--r:-3deg" data-optional data-photo="photos/moi-statue.jpg" data-cap="photo d'identité (avec une amie)"></figure>
+      <div class="clips">
+        <figure class="pola" style="--r:-4deg" data-optional data-photo="photos/moi-statue.jpg" data-cap="photo d'identité"></figure>
+        <figure class="pola" style="--r:3deg" data-optional data-photo="photos/guitare.jpg" data-cap="passion n°2 🎸"></figure>
+      </div>
       <dl class="fiche">
         <dt>Nom</dt><dd>Hakim</dd>
         <dt>Né en</dt><dd>2005 <span class="small">(jeune et ambitieux)</span></dd>
         <dt>Études</dt><dd>BUT TC <span class="small">(futur boss, note-le)</span></dd>
         <dt>Club</dt><dd>PSG, ultra <span class="small">(désolé d'avance si t'es pour l'OM)</span></dd>
-        <dt>Passions</dt><dd>Échecs ♟️, guitare 🎸, foot ⚽, voyages ✈️ <span class="small">(ce site, je l'avais prévu 3 coups à l'avance)</span></dd>
+        <dt>Passions</dt><dd>Échecs ♟️, guitare 🎸, foot ⚽, voyages ✈️, shopping 🛍️ <span class="small">(ce site, je l'avais prévu 3 coups à l'avance)</span></dd>
         <dt>Défauts</dt><dd>Aucun. J'ai vérifié deux fois.</dd>
         <dt>Talent caché</dt><dd>Faire des sites au lieu de juste demander</dd>
       </dl>
@@ -217,11 +220,28 @@ p{font-size:17px;line-height:1.45;margin:10px 0}
     <div class="card">
       <div class="kicker">Pièce n°6 · Passion voyage</div>
       <h2>Une de mes passions : <span class="hl">voyager</span>.</h2>
-      <p>Exemple : mon solo trip à New York. Preuves à l'appui.</p>
+      <p>Mes solo trips : <b>New York</b> 🗽 et <b>Rotterdam</b> 🇳🇱. Preuves à l'appui.</p>
       <div class="deck" id="deck"></div>
       <div class="tap">TOUCHE LES PHOTOS ↻</div>
       <p>La prochaine fois, je pars pas solo : je t'emmène dans <b>les plus beaux endroits</b>. New York, c'était juste l'entraînement.</p>
+      <p>Petit bonus de Rotterdam : j'ai même ramené des « space cakes »… de la frappe, j'ai jamais autant rigolé 😭</p>
       <p class="hand">(tu choisis la destination, je gère le reste) (je suis premier degré)</p>
+      <div class="row"><button class="btn next">Suivant →</button></div>
+    </div>
+  </section>
+
+  <!-- 5 ter · Shopping -->
+  <section class="slide">
+    <div class="card">
+      <div class="kicker">Pièce n°7 · Dossier shopping</div>
+      <h2>On m'a dit que t'aimais <span class="hl">le shopping</span>.</h2>
+      <p>Ça tombe bien. Voici quelques outfits, pour prouver que je suis à la hauteur :</p>
+      <div class="clips">
+        <figure class="pola" style="--r:-4deg" data-optional data-photo="photos/outfit-1.jpg" data-cap="outfit n°1"></figure>
+        <figure class="pola" style="--r:3deg" data-optional data-photo="photos/outfit-2.jpg" data-cap="outfit n°2"></figure>
+        <figure class="pola" style="--r:2deg" data-optional data-photo="photos/outfit-3.jpg" data-cap="outfit n°3"></figure>
+      </div>
+      <p>Bon, en vrai de vrai : <span class="hl">je suis pas un fashion</span>. J'ai fait ça juste pour toi, juste pour le site. Sinon je suis un vrai clochard 😭😭</p>
       <div class="row"><button class="btn next">Suivant →</button></div>
     </div>
   </section>
@@ -229,7 +249,7 @@ p{font-size:17px;line-height:1.45;margin:10px 0}
   <!-- 6 · Bonbon -->
   <section class="slide">
     <div class="card">
-      <div class="kicker">Pièce n°7 · Rapport du labo</div>
+      <div class="kicker">Pièce n°8 · Rapport du labo</div>
       <h2>Dernière analyse avant la grande question…</h2>
       <div class="vs">
         <div class="side"><span class="yr">MOI</span><span class="em">🫠</span><span class="small">red dingue</span></div>
@@ -300,7 +320,8 @@ const CONFIG = {
     ["photos/ny-pizza.jpg", "la vraie pizza new-yorkaise 🍕"],
     ["photos/ny-carlos.jpg", "Carlo's Bakery, spot validé"],
     ["photos/ny-times-square.jpg", "Times Square, évidemment"],
-    ["photos/ny-fresque.jpg", "le spot que les touristes ratent"]
+    ["photos/ny-fresque.jpg", "le spot que les touristes ratent"],
+    ["photos/rotterdam.jpg", "Rotterdam 🇳🇱, solo trip n°2"]
   ]
 };
 
